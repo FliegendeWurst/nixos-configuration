@@ -120,11 +120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792418190,
-        "narHash": "sha256-Tkis1qsaXlnW8nryVkRdxG768FrGhAoIbIH525hr0ZQ=",
+        "lastModified": 1792418936,
+        "narHash": "sha256-8hJSc6aNQXoh0nUlvIsllf0b4u638RDUxAXs5bPpw2I=",
         "owner": "FliegendeWurst",
         "repo": "nixpkgs-pr-build-bot",
-        "rev": "0e7990fb72bc98e4814f6917f576e00ea8fbb5b7",
+        "rev": "527be6c3587b4240f3b765a704e919502e46a198",
         "type": "github"
       },
       "original": {
