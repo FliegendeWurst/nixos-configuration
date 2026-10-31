@@ -466,6 +466,12 @@ rec {
     rustup
     cargo-outdated
     #jupyter
+    (vscode-with-extensions.override {
+      vscode = vscodium;
+      vscodeExtensions = [
+        vscode-extensions.rust-lang.rust-analyzer
+      ];
+    })
     vscodium
     jetbrains.idea
     androidStudioPackages.stable
@@ -539,7 +545,7 @@ rec {
     mpvPlus
     inkscape
     element-desktop
-    cura-appimage
+    #cura-appimage
     prusa-slicer
 
     lm_sensors
