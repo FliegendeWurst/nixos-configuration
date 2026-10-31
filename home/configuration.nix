@@ -484,7 +484,7 @@ rec {
     droidcam
     borgbackup
     #nixpkgs-review
-    nixfmt-rfc-style
+    nixfmt
     #gallery-dl
     yt-dlp
     #plantuml
