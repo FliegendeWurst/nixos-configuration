@@ -341,7 +341,7 @@ rec {
   # do not show unlock prompt on login
   security.pam.services.sddm.enableKwallet = lib.mkOverride 0 false;
 
-  services.paperless.enable = true;
+  # services.paperless.enable = true;
   services.paperless.consumptionDirIsPublic = true;
   services.paperless.settings = {
     PAPERLESS_TRAIN_TASK_CRON = "5 16 * * *";
