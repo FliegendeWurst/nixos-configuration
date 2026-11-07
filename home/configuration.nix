@@ -470,6 +470,8 @@ rec {
       vscode = vscodium;
       vscodeExtensions = [
         vscode-extensions.rust-lang.rust-analyzer
+        vscode-extensions.jnoortheen.nix-ide
+        nur.repos.fliegendewurst.arzg-sema
       ];
     })
     vscodium
