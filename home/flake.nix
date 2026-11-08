@@ -20,7 +20,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     trilium-notes = {
-      url = "github:TriliumNext/Trilium/v0.105.0";
+      url = "github:TriliumNext/Trilium/v0.107.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

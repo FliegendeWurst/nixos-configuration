@@ -246,16 +246,16 @@
         "pnpm2nix": "pnpm2nix"
       },
       "locked": {
-        "lastModified": 1787162243,
-        "narHash": "sha256-Kp9926+WQGbrOlvs8WIGwrP4A/+B2ujFS8MpTxGj3Qk=",
+        "lastModified": 1794174386,
+        "narHash": "sha256-hjAGsLXsApv4T0UDzZ8WwR3trQ0YePwgGRn6p3gHOJU=",
         "owner": "TriliumNext",
         "repo": "Trilium",
-        "rev": "a0908a6e1e1741a3c3824d803da07300183dcb0c",
+        "rev": "d83d7151f1c6d4292be88d8d34008f409b252f7f",
         "type": "github"
       },
       "original": {
         "owner": "TriliumNext",
-        "ref": "v0.105.0",
+        "ref": "v0.107.0",
         "repo": "Trilium",
         "type": "github"
       }
