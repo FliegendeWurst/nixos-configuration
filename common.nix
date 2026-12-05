@@ -24,12 +24,11 @@ rec {
         "steam-run"
         "steam-unwrapped"
         "mathematica"
-        "idea-ultimate"
-        "idea"
+        "intellij-idea"
         "android-studio"
         "sddm-theme-utah"
       ];
-    strictDepsByDefault = config.system.nixos.release == "26.11";
+    strictDepsByDefault = config.system.nixos.release == "36.11";
     permittedInsecurePackages = [
     ];
   };
@@ -47,7 +46,6 @@ rec {
   documentation.nixos.enable = false;
   environment.etc.issue.source = "/dev/null";
 
-  boot.initrd.systemd.enable = true;
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
@@ -95,7 +93,7 @@ rec {
   hardware.mcelog.enable = true;
   services.fstrim.enable = true;
   # the journal tends to fill up with junk
-  services.journald.extraConfig = "SystemMaxUse=100M";
+  services.journald.settings.Journal.SystemMaxUse = "100M";
 
   networking.useDHCP = true;
   networking.dhcpcd.wait = "background";
