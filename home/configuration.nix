@@ -523,7 +523,7 @@ rec {
     #mathematica
     gparted
     qdirstat
-    libreoffice-qt6-fresh
+    libreoffice-qt
     qbittorrent
     telegram-desktop
     signal-desktop
