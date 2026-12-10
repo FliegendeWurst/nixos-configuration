@@ -10,7 +10,7 @@
 
 let
   gaming = true;
-  linuxPackages = pkgs.linuxPackages_6_12; # some LTS version
+  linuxPackages = pkgs.linuxPackages_6_18; # some LTS version
   mpvPlus =
     with pkgs;
     mpv.override {
