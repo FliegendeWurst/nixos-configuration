@@ -310,6 +310,13 @@
           '';
           proxyPass = "http://127.0.0.1:23377";
         };
+        locations."/radio" = {
+          extraConfig = ''
+            rewrite ^/radio$ / break;
+            rewrite ^/radio(.+)$ $1 break;
+          '';
+          proxyPass = "http://127.0.0.1:24949";
+        };
       };
       "git.fliegendewurst.eu" = {
         forceSSL = true;
@@ -405,6 +412,21 @@
 
   security.acme.acceptTerms = true;
   security.acme.defaults.email = "2012gdwu@posteo.de";
+
+  services.liquidsoap.streams = {
+    radio = "/var/music/radio.liq";
+  };
+
+  services.icecast = {
+    enable = true;
+    hostname = "fliegendewurst.eu";
+    listen.port = 20122;
+    admin.password = "6QwhT4P5IQoU5hQW58n7J8c8mNXF64Foolp";
+
+    extraConfig = ''
+      <source-password>JpBGBqRdLKGeNAkR88KaoGFevSAeIcEBD6E</source-password>
+    '';
+  };
 
   programs.vim.enable = true;
   programs.vim.defaultEditor = true;
